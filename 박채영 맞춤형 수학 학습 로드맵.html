@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박채영 학생 수학 최상위권 도약 로드맵</title>
+    <style>
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css');
+
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #2b6cb0;
+            --accent-color: #ecc94b;
+            --bg-color: #f7fafc;
+            --text-main: #2d3748;
+            --text-light: #4a5568;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Pretendard', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #e2e8f0;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--secondary-color);
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: var(--secondary-color);
+            margin-top: 0;
+            font-size: 1.2rem;
+        }
+
+        /* 4단계 구조 박스 디자인 */
+        .step-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .step-box {
+            background: var(--white);
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .step-box .step-num {
+            background: var(--secondary-color);
+            color: var(--white);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .step-box h4 {
+            margin: 0 0 10px 0;
+            color: var(--primary-color);
+        }
+
+        .step-box p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* 연결 선(화살표) 효과 - 데스크톱에서만 */
+        @media (min-width: 768px) {
+            .step-box:not(:last-child)::after {
+                content: '➔';
+                position: absolute;
+                right: -15px;
+                top: 50%;
+                transform: translateY(-50%);
+                color: var(--secondary-color);
+                font-size: 1.5rem;
+                z-index: 10;
+            }
+        }
+
+        /* 오답노트 5대 요소 리스트 */
+        .checklist {
+            list-style: none;
+            padding: 0;
+        }
+
+        .checklist li {
+            background: #edf2f7;
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 6px;
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .checklist li::before {
+            content: '✓';
+            color: var(--secondary-color);
+            font-weight: bold;
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+
+        .highlight {
+            background-color: rgba(236, 201, 75, 0.3);
+            padding: 0 4px;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: var(--text-main);
+            color: var(--white);
+            text-align: center;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 50px;
+        }
+
+        footer h2 {
+            margin: 0 0 10px 0;
+            color: var(--accent-color);
+            font-size: 1.4rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 1rem;
+            color: #cbd5e0;
+        }
+
+        footer a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>박채영 학생 수학 최상위권 도약 로드맵</h1>
+        <p>1일 1문제, 20분의 치열한 몰입으로 완성하는 수능 수학 완전 정복</p>
+    </header>
+
+    <div class="card" style="border-left-color: var(--accent-color);">
+        <h3>💡 원장님 코멘트</h3>
+        <p>채영 학생, 모의고사 난이도에 따라 점수가 출렁이고 낯선 조건에 무너지는 답답함을 이겨내기 위해 <strong>'하루 1문제씩 20분간 치열하게 고민하겠다'</strong>는 결심을 한 것은 최상위권 도약을 위한 가장 훌륭한 첫걸음입니다. 막연한 양치기에서 벗어나, 아래의 전문가 로드맵을 100% 흡수하여 단단한 수학 실력을 완성해 봅시다.</p>
+    </div>
+
+    <h2 class="section-title">Step 1. 20분의 몰입 : 문항 구조 분석 (Reverse Engineering)</h2>
+    <div class="card">
+        <p>어려운 문제는 여러 개념의 결합입니다. 막연히 덤비지 말고, <span class="highlight">입과 손을 사용해 문제를 쪼개서 분석</span>하세요.</p>
+        <ul>
+            <li><strong>단서 찾기 훈련:</strong> 어떤 교과서 개념들이 결합하여 이 낯선 상황을 만들었는지 출제자의 의도를 역추적합니다.</li>
+            <li><strong>조건과 개념 매칭:</strong> "이런 표현이 등장하면 이렇게 푼다"는 수학적 클리셰를 찾고, 노트 양쪽에 개념을 적어 연결합니다.</li>
+            <li><strong>유연한 시간 조절:</strong> 무작정 20분을 버티는 것이 아니라, 10~15분 몰입 후 진전이 없다면 해설지를 수단으로 활용합니다.</li>
+        </ul>
+    </div>
+
+    <h2 class="section-title">Step 2. 인지적 병목 진단 : 나는 왜 틀렸는가?</h2>
+    <p style="margin-bottom: 20px; color: var(--text-light);">조지 폴리아(George Polya)의 문제 해결 4단계에 맞춰 실패 지점을 정확히 진단합니다.</p>
+    <div class="step-container">
+        <div class="step-box">
+            <span class="step-num">1</span>
+            <h4>문제 이해 실패</h4>
+            <p>문장형 조건을 수식이나 그래프로 번역하지 못한 경우 (밑줄 및 미지수 설정 훈련)</p>
+        </div>
+        <div class="step-box">
+            <span class="step-num">2</span>
+            <h4>계획 수립 실패</h4>
+            <p>어떤 개념을 쓸지 몰랐던 경우 (출제 조건 역추적 훈련)</p>
+        </div>
+        <div class="step-box">
+            <span class="step-num">3</span>
+            <h4>계획 실행 실수</h4>
+            <p>계산이 꼬인 경우 (줄 맞춰 수식 전개, 괄호 사용 습관 교정)</p>
+        </div>
+        <div class="step-box">
+            <span class="step-num">4</span>
+            <h4>반성 누락</h4>
+            <p>도출된 답이 조건(예: x>0)에 맞는지 원래 식에 대입 확인 누락</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">Step 3. 전략적 수학 오답 노트 작성법</h2>
+    <div class="card">
+        <h3>해설지 활용의 법칙: 단순 정답 확인이 아닌 '사고 흐름 교정'</h3>
+        <p>해설의 힌트(첫 한두 줄)만 확인한 뒤 다시 스스로 풀어보세요. 나의 풀이와 해설지를 꼼꼼히 비교하며 끊어진 논리를 연결해야 합니다.</p>
+        
+        <h4 style="margin-top: 20px;">완벽한 오답 노트를 위한 5가지 필수 요소</h4>
+        <ul class="checklist">
+            <li><strong>문제 출처:</strong> 과목, 회차, 문항 번호 명시 (예: 24년 3월 모의고사 15번)</li>
+            <li><strong>구체적인 오답 이유:</strong> "단순 실수"가 아닌 "2를 3으로 잘못 봄", "비례식 설정 오류" 등 구체적 서술</li>
+            <li><strong>관련 개념 정리:</strong> 풀이를 보고 놓쳤던 핵심 기본 개념을 요약하여 기록</li>
+            <li><strong>자신의 언어로 풀어쓰기:</strong> 수식만 적지 말고 정답으로 가는 논리적 흐름을 말로 풀어쓰기</li>
+            <li><strong>유사 문제 연결:</strong> 비슷한 유형의 기출이나 응용문항을 1~2개 연결 (유형별 반복 사이클)</li>
+        </ul>
+        <p style="font-size: 0.9rem; color: var(--text-light); margin-top: 15px;">※ 노트 정리가 시간 낭비로 느껴진다면, 수첩을 활용해 '왜 틀렸는지(교훈/행동 영역)'만 단원별로 글로 작성해도 훌륭합니다.</p>
+    </div>
+
+    <h2 class="section-title">Step 4. 모의고사 운용 전략 & 멘탈 관리</h2>
+    <div class="card">
+        <h3>기출 '양치기'의 함정에서 벗어나기</h3>
+        <p>단순히 익숙한 문제만 반복해서는 꼬인 문제를 풀 수 없습니다. 풀리지 않더라도 집요하게 파고드는 '담금질'이 필요합니다.</p>
+        <hr style="border: 0; border-top: 1px dashed #cbd5e0; margin: 20px 0;">
+        <h3>실전 시간 배분 (막히면 쿨하게 넘기기)</h3>
+        <p>점수가 70점대로 출렁이는 것은 시험 운용 능력이 부족하기 때문입니다. 특정 문제에서 막히면 <strong>과감히 별표를 치고 넘긴 뒤</strong>, 끝까지 푼 다음 다시 돌아오는 훈련을 해야 합니다. 뇌가 리셋되어 안 보이던 풀이가 보입니다.</p>
+        <hr style="border: 0; border-top: 1px dashed #cbd5e0; margin: 20px 0;">
+        <h3>나만의 '행동 영역' 구축</h3>
+        <p>"이런 조건이 나오면 그래프의 대칭성을 먼저 확인한다"와 같이 자신이 놓친 발상을 <strong>한 문장으로 요약한 교훈 노트</strong>를 만들어 시험 직전까지 체화하세요.</p>
+    </div>
+
+    <footer>
+        <h2>미사이든학원 / 이든관리형학습센터</h2>
+        <p>학생의 단단한 성장을 돕는 입시 전문가 <strong>황붕주 원장</strong></p>
+        <p>📍 위치: 미사강변대로 80 그린프라자 7층</p>
+        <p>📞 상담문의: <strong>010-8442-2817</strong></p>
+        <p>🌐 공식 블로그: <a href="https://blog.naver.com/mb21c" target="_blank">https://blog.naver.com/mb21c</a></p>
+    </footer>
+</div>
+
+</body>
+</html>
